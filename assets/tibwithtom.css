@@ -1,0 +1,194 @@
+/* Thème « Tom tibétain » : reprend la charte de tibwithtom.com */
+:root {
+  --encre: #221e1a;
+  --encre-douce: #5d554b;
+  --filet: #e2d8c5;
+  --grenat: #7b2232;
+  --grenat-fonce: #651b29;
+  --indigo: #1a2341;
+  --indigo-clair: #c9cedd;
+  --lin: #f1ebdf;
+  --or: #d4aa45;
+  --turquoise: #1d6f68;
+  --papier: #fbf9f5;
+  --font-body: "Source Sans 3", "Noto Serif Tibetan", system-ui, sans-serif;
+  --font-heading: "EB Garamond", "Noto Serif Tibetan", Georgia, serif;
+  --font-tib: "Noto Serif Tibetan", serif;
+}
+
+html body {
+  font-family: var(--font-body);
+  font-size: 17px;
+  color: var(--encre);
+  background: var(--papier);
+  padding: 0;
+}
+
+/* ---------- Barre du site ---------- */
+html body header.ttb-bar {
+  display: block;
+  color: var(--encre);
+  background: var(--papier);
+  border-bottom: 1px solid var(--filet);
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.ttb-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.ttb-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--encre);
+}
+.ttb-logo-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  background: var(--grenat);
+  color: var(--papier);
+  font-family: var(--font-tib);
+  font-size: 20px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ttb-logo-name {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 500;
+}
+.ttb-nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.ttb-nav a {
+  color: var(--encre-douce);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.ttb-nav a:hover { color: var(--grenat); }
+
+/* ---------- Pied de page ---------- */
+html body footer.ttb-footer {
+  padding: 0;
+  margin: 0;
+  opacity: 1;
+  border: 0;
+  text-align: left;
+  font-family: var(--font-body);
+  background: var(--indigo);
+  color: var(--indigo-clair);
+  margin-top: 0;
+}
+.ttb-footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 15px;
+}
+.ttb-footer .ttb-logo { color: var(--papier); }
+.ttb-footer a { color: var(--or); text-decoration: none; }
+.ttb-footer a:hover { text-decoration: underline; }
+
+@media (max-width: 700px) {
+  .ttb-nav { display: none; }
+}
+
+/* ===== Skin : Recueil de citations (index) ===== */
+
+/* Palette du site, mode clair imposé (les variables sombres sont écrasées aussi) */
+html:root, html:root[data-theme], html:root:not([data-theme="light"]) {
+  color-scheme: light;
+  --ink: #221e1a;
+  --ink-soft: #5d554b;
+  --parchment: #f1ebdf;
+  --parchment-edge: #e2d8c5;
+  --cinabre: #7b2232;
+  --cinabre-soft: #7b223226;
+  --or: #d4aa45;
+  --night: #fbf9f5;
+  --night-card: #fff;
+  --rule: #e2d8c5;
+  --flag-blue: #3d5a8a;
+  --flag-green: #1d6f68;
+  --flag-yellow: #d4aa45;
+  --focus: #7b2232;
+}
+
+html body { overflow-x: clip; background: #fbf9f5; }
+html body .wrap { padding-top: 0; }
+
+/* Bandeau indigo pleine largeur */
+html body header.masthead {
+  margin: 0 calc(50% - 50vw) 3.5rem;
+  padding: 4rem 1.5rem 3.6rem;
+  background: #1a2341;
+  color: #fbf9f5;
+  text-align: center;
+  border-bottom: 3px solid #d4aa45;
+}
+html body header.masthead .flags span { opacity: 0.9; }
+html body header.masthead .flags span:nth-child(2) { background: #fbf9f5; }
+html body header.masthead .flags span:nth-child(3) { background: #c0475a; }
+html body header.masthead .seal { color: #d4aa45; }
+html body header.masthead h1 {
+  font-family: "Noto Serif Tibetan", serif;
+  font-style: normal;
+  font-weight: 400;
+  color: #fbf9f5;
+  line-height: 1.6;
+}
+html body header.masthead .kicker {
+  font-family: "Source Sans 3", sans-serif;
+  font-weight: 600;
+  color: #d4aa45;
+}
+html body header.masthead .lede {
+  color: #c9cedd;
+  font-family: "EB Garamond", serif;
+  font-size: 1.15rem;
+}
+
+/* Cartes */
+html body .card {
+  background: #fff;
+  border: 1px solid #e2d8c5;
+  border-radius: 4px;
+  box-shadow: none;
+}
+html body .card::before { background: #7b2232; opacity: 0.55; }
+html body .card:hover, html body .card:focus-visible {
+  border-color: #7b2232;
+  box-shadow: 0 8px 22px -14px rgba(26, 35, 65, 0.45);
+}
+html body .card .tib-line { color: #1a2341; }
+html body .ep, html body .meta, html body .points > span,
+html body > .wrap > footer {
+  font-family: "Source Sans 3", sans-serif;
+}
+html body .ep { color: #7b2232; font-weight: 600; }
+html body .points > span { color: #7b2232; border-color: #7b223240; }
+html body .gloss { color: #5d554b; }
+
+html body .wrap > footer .seal { color: #d4aa45; }
